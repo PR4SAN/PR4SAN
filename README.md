@@ -24,7 +24,6 @@
 - 🎯 **[Planning Poker Tool](https://planningpoker.live)** — Free real-time Scrum estimation platform used by 200+ people daily (Next.js, WebSockets, Tailwind)
 - 📱 **[Subscription Tracker iOS](https://getrecurro.app/)** — React Native app with on-device storage, smart reminders & PDF exports
 - 🛠️ **[DevUtils](https://marketplace.visualstudio.com/items?itemName=suprasanna.devutils)** — VS Code extension with 12+ integrated developer tools
-- 🔧 **[spartan.ng](https://spartan.ng)** — Maintainer • Angular's answer to shadcn/ui
 
 ---
 
