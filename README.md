@@ -42,8 +42,8 @@ Tools         │ Git • Docker • Webpack • Firebase • Figma
 ## Connect
 
 [![Portfolio](https://img.shields.io/badge/-suprasannaojha.com-FF5722?style=flat-square&logo=google-chrome&logoColor=white)](https://suprasannaojha.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/pr4san/)](https://www.linkedin.com/in/pr4san/)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PR4SAN)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/pr4san/)](https://www.linkedin.com/in/suprasannaojha/)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suprasannaojha)
 [![Email](https://img.shields.io/badge/-suprasanna@ojha.org-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:suprasanna@ojha.org)
 
 ---
